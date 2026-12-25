@@ -53,7 +53,7 @@
   <tr>
     <td width="60%" valign="middle">
       <ul>
-        <li><img src="https://api.iconify.design/lucide/telescope.svg?color=%23A855F7" width="16" align="absmiddle" /> Currently working on <b>Transformer Fault Prediction</b> (ML project)</li>
+        <li><img src="https://api.iconify.design/lucide/telescope.svg?color=%23A855F7" width="16" align="absmiddle" /> Currently building <b>DevNest</b> &amp; <b>IntervAI</b> (Full-Stack &amp; AI Agent systems)</li>
         <li><img src="https://api.iconify.design/lucide/sprout.svg?color=%23A855F7" width="16" align="absmiddle" /> Mastering <b>Next.js 14</b>, <b>Cloud Security</b>, and <b>Advanced DevOps</b></li>
         <li><img src="https://api.iconify.design/lucide/users.svg?color=%23A855F7" width="16" align="absmiddle" /> Open to collaborating on <b>Open Source</b> and <b>Full-Stack</b> projects</li>
         <li><img src="https://api.iconify.design/lucide/message-square-text.svg?color=%23A855F7" width="16" align="absmiddle" /> Ask me about <b>Java, React, and Cloud Architecture</b></li>
@@ -108,11 +108,22 @@
 <h2 align="center"><img src="https://api.iconify.design/lucide/star.svg?color=%23A855F7" width="28" align="absmiddle" /> Featured Projects</h2>
 
 <div align="center">
-  <a href="https://github.com/Chran19/GreenBasket">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Chran19&repo=GreenBasket&theme=radical&hide_border=true" alt="GreenBasket" />
+  <a href="https://github.com/Chran19/devnest">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chran19&repo=devnest&theme=radical&hide_border=true" alt="DevNest" />
   </a>
-  <a href="https://github.com/Chran19/Transformer-Fault-Prediction">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Chran19&repo=Transformer-Fault-Prediction&theme=radical&hide_border=true" alt="Transformer-Fault-Prediction" />
+  <a href="https://github.com/Chran19/IntervAI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chran19&repo=IntervAI&theme=radical&hide_border=true" alt="IntervAI" />
+  </a>
+  <br />
+  <a href="https://github.com/Chran19/Voice-First-Multilingual-Agricultural-Assistant">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chran19&repo=Voice-First-Multilingual-Agricultural-Assistant&theme=radical&hide_border=true" alt="Voice-First Multilingual Agricultural Assistant" />
+  </a>
+  <a href="https://github.com/Chran19/StudyPlannerAIAssistant">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chran19&repo=StudyPlannerAIAssistant&theme=radical&hide_border=true" alt="StudyPlannerAIAssistant" />
+  </a>
+  <br />
+  <a href="https://github.com/Chran19/jenkins-terraform-aws-cicd-pipeline">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chran19&repo=jenkins-terraform-aws-cicd-pipeline&theme=radical&hide_border=true" alt="Jenkins Terraform AWS CI/CD Pipeline" />
   </a>
 </div>
 
@@ -122,8 +133,11 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[GreenBasket](https://github.com/Chran19/GreenBasket)** | Farmer-to-Consumer e-commerce platform | `Java` `Spring Boot` `MySQL` |
-| **[Transformer-Fault-Prediction](https://github.com/Chran19/Transformer-Fault-Prediction)** | ML model for predicting transformer faults | `Python` `Machine Learning` |
+| **[DevNest](https://github.com/Chran19/devnest)** | Personal Developer &amp; Career Operating System | `MongoDB` `Express` `React` `Node.js` |
+| **[IntervAI](https://github.com/Chran19/IntervAI)** | AI mock interview platform with sequential AI agents | `TypeScript` `Groq LLMs` `FAISS RAG` `Whisper` |
+| **[Agri-Voice Assistant](https://github.com/Chran19/Voice-First-Multilingual-Agricultural-Assistant)** | Voice-first multilingual assistant for Indian farmers (Marathi, Hindi, English) | `Python` `RAG` `Speech AI` |
+| **[StudyPlannerAIAssistant](https://github.com/Chran19/StudyPlannerAIAssistant)** | AI-powered study planner with personalized plans, chat &amp; reminders | `Java` `Groq Llama 3.1` |
+| **[AWS CI/CD Pipeline](https://github.com/Chran19/jenkins-terraform-aws-cicd-pipeline)** | Automated Jenkins CI/CD &amp; Terraform AWS Infrastructure as Code | `Jenkins` `Terraform` `AWS` `Python` |
 
 </div>
 
@@ -133,8 +147,8 @@
 <h2 align="center"><img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%23A855F7" width="28" align="absmiddle" /> GitHub Analytics</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Chran19&show_icons=true&theme=radical&hide_border=true&count_private=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Chran19&layout=compact&theme=radical&hide_border=true&langs_count=8" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Chran19&show_icons=true&theme=radical&hide_border=true&count_private=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chran19&layout=compact&theme=radical&hide_border=true&langs_count=8" height="175" alt="Top Languages" />
 </div>
 
 <br />
@@ -146,7 +160,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chran19&theme=react-dark&bg_color=141321&color=a855f7&line=fe428e&point=f8d847&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chran19&theme=radical" width="95%" alt="GitHub Profile & Contribution Summary" />
 </div>
 
 ---
